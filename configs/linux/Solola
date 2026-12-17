@@ -160,7 +160,7 @@ interface Ethernet0/0
  duplex auto
 !
 interface Ethernet0/1
- description to_LAN_Escuintla
+ description to_LAN_Solola
  ip address 172.16.4.1 255.255.255.0
  duplex auto
  ipv6 address 2001:58:212:4::1/64
