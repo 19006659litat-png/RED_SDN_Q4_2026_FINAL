@@ -65,7 +65,7 @@ password encryption aes
 !
 !
 !
-username superadmin privilege 15 secret 5 $1$JmUt$m3sZv/1ExDpCgcOmJU55i/
+username superadmin privilege 15 secret 5 $1$EMjU$YylNkV3amYjfkHaVHmQdv1
 !
 redundancy
 !
